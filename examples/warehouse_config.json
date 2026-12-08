@@ -1,0 +1,12 @@
+{
+  "lambda_g": 6.0,
+  "lambda_f": 3.0,
+  "p_g": 0.40,
+  "p_f": 0.50,
+  "q_g": 8,
+  "q_f": 4,
+  "n_workers": 4,
+  "horizon": 168.0,
+  "warmup": 24.0,
+  "tie_breaker": "longest_wait"
+}
